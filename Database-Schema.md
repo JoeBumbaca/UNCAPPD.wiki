@@ -34,7 +34,7 @@
 | abv         | float     | not null                  |
 | avg_rating  | integer   | not null                  |
 | description | text      | not null                  |
-| reviewer_id | integer   | not null                  |
+| reviewer_ids | integer   | not null                  |
 | review_ids   | integer   | not null                 |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
