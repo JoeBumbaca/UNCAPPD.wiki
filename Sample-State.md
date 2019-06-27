@@ -32,7 +32,7 @@
         id: 12,
         name: "Budweiser",
         style: "American Lager",
-        abv: 4.
+        abv: 4,
         avg_rating: 2.0,
         description: "Fizzy yellow beer.",
         review_ids: [2, 4]
