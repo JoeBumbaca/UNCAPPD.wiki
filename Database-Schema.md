@@ -23,3 +23,27 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+
+                     beers
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| name        | string    | not null, indexed, unique |
+| style       | string    | not null                  |
+| avg_rating  | integer   | not null                  |
+| description | text      | not null                  |
+| reviewer_id | integer   | not null                  |
+| review_id   | integer   | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+                     toasts
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| review_id   | integer   | not null                  |
+| toaster_id  | integer   | not null, indexed, unique |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
