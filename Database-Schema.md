@@ -13,3 +13,11 @@
 
                      reviews
 
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| beer_id     | integer   | not null, indexed     |
+| reviewer_id | integer   | not null, indexed     |
+| rating      | integer   | not null              |
+| body        | text      | not null              |
+
