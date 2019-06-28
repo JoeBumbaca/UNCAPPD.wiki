@@ -1,15 +1,20 @@
-## MVP List
+# MVP List
 
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku (07/02/19)
 
-### 2. Beers CRUD
+### 2. New account creation, login, demo login (07/03/19, 2 days)
+     - Users can sign up, sign in, log out
+     - Users can use a demo login to try out the site
+     - Create authorized and protected routes to allow/prevent content from being accessed
 
-### 3. Checkins / Reviews
+### 3. Beers CRUD
 
-### 4. Profile
+### 4. Checkins / Reviews
 
-### 5. Review Feed
+### 5. Profile
 
-### 6. Toasts
+### 6. Review Feed
 
-### 7. Production README
+### 7. Toasts
+
+### 8. Production README
