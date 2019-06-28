@@ -5,9 +5,10 @@
 ### 2. New account creation, login, demo login (07/03/19, 2 days)
      - Users can sign up, sign in, log out
      - Users can use a demo login to try out the site
-     - Create authorized and protected routes to allow/prevent content from being accessed
+     - Create authorized/protected routes to allow/prevent content from being accessed
 
 ### 3. Beers CRUD
+     - 
 
 ### 4. Checkins / Reviews
 
