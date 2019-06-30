@@ -3,9 +3,9 @@
 ### 1. Hosting on Heroku (07/02/19)
 
 ### 2. New account creation, login, demo login (07/03/19, 2 days)
-     *  Users can sign up, sign in, log out
-     * Users can use a demo login to try out the site
-     * Create authorized/protected routes to allow/prevent content from being accessed
+*  Users can sign up, sign in, log out
+* Users can use a demo login to try out the site
+* Create authorized/protected routes to allow/prevent content from being accessed
 
 ### 3. Beers CRUD
      - 
