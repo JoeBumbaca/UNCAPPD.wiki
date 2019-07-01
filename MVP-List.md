@@ -16,12 +16,15 @@ UNCAPPD, an UNTAPPD clone, is a social media platform that allows users to check
 
 ### 4. Check-ins / Reviews (07/07/19, 2 days)
 * Logged in users can check-in and review an already created beer.
-* 
-### 5. Profile
+
+### 5. Profile (07/11/19, 1 day)
 * Users have a profile that displays their check-ins/reviews.
 
-### 6. Review Feed
+### 6. Review Feed (07/12/19, 1 day)
+* Users can view a feed of all reviews.
 
-### 7. Toasts
+### 7. Toasts (07/13/19, 1 day)
+* Users can toast other check-ins/reviews.
+* Each check-in/review has it's total number of toasts displayed.
 
 ### 8. Production README
