@@ -1,3 +1,3 @@
 Welcome to the UNCAPPD wiki!
 
-This will be a fullstack clone of the popular UNTAPPD web app!
+This is a fullstack clone of the popular UNTAPPD web app!  It was created with a Rails backend, and utilizes React/Redux on the frontend.  
