@@ -23,8 +23,10 @@ UNCAPPD, an UNTAPPD clone, is a social media platform that allows users to check
 ### 6. Review Feed (07/10/19, 1 day)
 * Users can view a feed of all reviews.
 
-### 7. Toasts (07/11/19, 1 day)
+### 7. Production README
+
+## BONUS - to be completed if time allows
+
+### 1. Toasts (07/11/19, 1 day)
 * Users can toast other check-ins/reviews.
 * Each check-in/review has it's total number of toasts displayed.
-
-### 8. Production README
