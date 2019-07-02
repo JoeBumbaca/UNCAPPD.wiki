@@ -4,18 +4,15 @@
     users: {
       1: {
         id: 1,
-        username: 'joe bumbaca',
-        review_ids: [1, 4]
+        username: 'joe bumbaca'
       },
       5: {
         id: 5,
-        username: 'giancarlo suds',
-        review_ids: [2]
+        username: 'giancarlo suds'
       },
       8: {
         id: 8,
-        username: 'michelle wilber',
-        review_ids: [3]
+        username: 'michelle wilber'
       }
     },
     beers: {
@@ -24,9 +21,7 @@
         name: "Ballast Point Sculpin",
         style: "IPA",
         abv: 7,
-        avg_rating: 5,
-        description: "Hints of bright apricot, peach, mango and lemon.",
-        review_ids: [1]
+        description: "Hints of bright apricot, peach, mango and lemon."
       }
       12: {
         id: 12,
