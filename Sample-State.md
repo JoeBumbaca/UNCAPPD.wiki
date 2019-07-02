@@ -28,18 +28,14 @@
         name: "Budweiser",
         style: "American Lager",
         abv: 4,
-        avg_rating: 2.0,
-        description: "Fizzy yellow beer.",
-        review_ids: [2, 4]
+        description: "Fizzy yellow beer."
       }
       15: {
         id: 15,
         name: "Old Rasputin",
         style: "Imperial Russian Stout",
         abv: 9,
-        avg_rating: 4,
         description: "Viscous, heavy, high in alcohol.",
-        review_ids: [3]
       }
     },
     reviews: {
