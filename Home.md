@@ -4,12 +4,12 @@ This is a fullstack clone of the popular UNTAPPD web app!  It was created with a
 
 [Live App!](https://github.com/JoeBumbaca/UNCAPPD/wiki)
 
-[Backend Routes]
+[Backend Routes](https://github.com/JoeBumbaca/UNCAPPD/wiki/Backend-Routes)
 
-[Database Schema]
+[Database Schema](https://github.com/JoeBumbaca/UNCAPPD/wiki/Database-Schema)
 
-[Frontend Routes]
+[Frontend Routes](https://github.com/JoeBumbaca/UNCAPPD/wiki/Frontend-Routes)
 
-[MVP List]
+[MVP List](https://github.com/JoeBumbaca/UNCAPPD/wiki/MVP-List)
 
-[Sample State]
+[Sample State](https://github.com/JoeBumbaca/UNCAPPD/wiki/Sample-State)
