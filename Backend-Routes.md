@@ -6,6 +6,7 @@
 ## API Endpoints
 ### `users`
 * `GET /api/users` - displays the user feed of most recent reviews
+* `GET /api/user/:id` - user profile page
 * `POST /api/users` - sign up
 
 ### `session`
