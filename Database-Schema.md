@@ -40,17 +40,11 @@
 | `name`        | string    | not null, indexed, unique |
 | `style`       | string    | not null                  |
 | `abv`         | float     | not null                  |
-| `avg_rating`  | integer   | not null                  |
 | `description` | text      | not null                  |
-| `reviewer_ids` | integer  |                           |
-| `review_ids`   | integer  | indexed, foreign key      |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
-* `reviewer_ids` references `users`
 * index on `name, unique: true`
-* `review_id` references `reviews`
-* indexed on `review_id`
 
 
 ##                `toasts`
