@@ -27,7 +27,7 @@
 | `updated_at`  | datetime  | not null              |
 
 * `beer_id` references `beers`
-* index on `beer_id, unique: true`
+* index on `beer_id`
 * `reviewer_i`d references `users`
 * index on `reviewer_id` 
 
