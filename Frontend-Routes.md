@@ -5,9 +5,8 @@ The components are organized as follows:
   * `App`
     * `Navbar`
     * Main Component
-    * `Footer`
 
-The following routes, defined in `App`, will render components between `Navbar` and `Footer`.
+The following routes, defined will be defined in `App`.
 
 * `/`
   * `Splash`
